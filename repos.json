@@ -1,6 +1,6 @@
 {
   "user": "lianbeast",
-  "generated_at": "2026-12-08T10:01:10.725739+00:00",
+  "generated_at": "2026-12-08T17:55:20.682426+00:00",
   "count": 180,
   "repos": [
     {
@@ -25,10 +25,10 @@
       "upstream": "FlashML-org/FreeVideo",
       "upstream_branch": "main",
       "drift_status": "behind",
-      "behind": 645,
+      "behind": 695,
       "ahead": 0,
-      "drift_detail": "behind by 645",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 695",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "googlish-hyprlock-theme",
@@ -55,7 +55,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Lian-Arch-Linux-Site",
@@ -122,21 +122,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 155232,
+      "size": 155230,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-11-01T03:13:48Z",
       "updated_at": "2026-11-21T17:12:31Z",
-      "pushed_at": "2026-12-07T13:31:44Z",
+      "pushed_at": "2026-12-08T14:29:49Z",
       "upstream": "timoncool/YuE2-Studio",
       "upstream_branch": "main",
       "drift_status": "behind",
-      "behind": 682,
-      "ahead": 15,
-      "drift_detail": "behind by 682, 15 local commit(s)",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "behind": 683,
+      "ahead": 16,
+      "drift_detail": "behind by 683, 16 local commit(s)",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "stremio-web",
@@ -160,10 +160,10 @@
       "upstream": "Stremio/stremio-web",
       "upstream_branch": "development",
       "drift_status": "behind",
-      "behind": 1057,
+      "behind": 1059,
       "ahead": 0,
-      "drift_detail": "behind by 1057",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 1059",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "echo-dot-assist",
@@ -187,10 +187,10 @@
       "upstream": "Gamer92000/echo-dot-assist",
       "upstream_branch": "main",
       "drift_status": "behind",
-      "behind": 93,
+      "behind": 99,
       "ahead": 0,
-      "drift_detail": "behind by 93",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 99",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "GitHub-Repos",
@@ -203,14 +203,14 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 1350,
+      "size": 1358,
       "fork": false,
       "archived": false,
       "has_pages": true,
       "default_branch": "main",
       "created_at": "2026-10-09T06:21:44Z",
       "updated_at": "2026-11-12T15:53:29Z",
-      "pushed_at": "2026-12-08T00:51:55Z",
+      "pushed_at": "2026-12-08T10:01:12Z",
       "upstream": "",
       "upstream_branch": "",
       "drift_status": "",
@@ -268,10 +268,10 @@
       "upstream": "tangency-labs/solidcraft",
       "upstream_branch": "main",
       "drift_status": "behind",
-      "behind": 23066,
+      "behind": 23598,
       "ahead": 0,
-      "drift_detail": "behind by 23066",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 23598",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "The-Sleep-Etiquette",
@@ -325,7 +325,7 @@
       "behind": 48,
       "ahead": 0,
       "drift_detail": "behind by 48",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "FL-STUDIO-AI",
@@ -379,7 +379,7 @@
       "behind": 5,
       "ahead": 0,
       "drift_detail": "behind by 5",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "x-tools",
@@ -406,7 +406,7 @@
       "behind": 14,
       "ahead": 0,
       "drift_detail": "behind by 14",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "kde-glassy-system-monitor",
@@ -433,7 +433,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "nerd-fonts",
@@ -460,7 +460,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "ever-gauzy",
@@ -484,10 +484,10 @@
       "upstream": "ever-co/gauzy",
       "upstream_branch": "develop",
       "drift_status": "behind",
-      "behind": 1601,
+      "behind": 1605,
       "ahead": 0,
-      "drift_detail": "behind by 1601",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 1605",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "awesome-seedance-2.5",
@@ -514,7 +514,7 @@
       "behind": 17,
       "ahead": 0,
       "drift_detail": "behind by 17",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "awesome-seedance-2.5-prompts-skills",
@@ -541,7 +541,7 @@
       "behind": 17,
       "ahead": 0,
       "drift_detail": "behind by 17",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "oil-ui",
@@ -568,7 +568,7 @@
       "behind": 14,
       "ahead": 0,
       "drift_detail": "behind by 14",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "desigma",
@@ -595,7 +595,7 @@
       "behind": 68,
       "ahead": 0,
       "drift_detail": "behind by 68",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "iFixAi",
@@ -619,10 +619,10 @@
       "upstream": "ifixai-ai/iFixAi",
       "upstream_branch": "main",
       "drift_status": "behind",
-      "behind": 17,
+      "behind": 19,
       "ahead": 0,
-      "drift_detail": "behind by 17",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 19",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "rembrandt",
@@ -649,7 +649,7 @@
       "behind": 42,
       "ahead": 0,
       "drift_detail": "behind by 42",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "magicui",
@@ -676,7 +676,7 @@
       "behind": 16,
       "ahead": 0,
       "drift_detail": "behind by 16",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "ascii",
@@ -703,7 +703,7 @@
       "behind": 3,
       "ahead": 0,
       "drift_detail": "behind by 3",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "rea",
@@ -727,10 +727,10 @@
       "upstream": "morluto/rea",
       "upstream_branch": "main",
       "drift_status": "behind",
-      "behind": 4052,
+      "behind": 4130,
       "ahead": 0,
-      "drift_detail": "behind by 4052",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 4130",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "voicestudio",
@@ -753,11 +753,11 @@
       "pushed_at": "2026-11-21T16:10:32Z",
       "upstream": "debpalash/VoiceStudio",
       "upstream_branch": "main",
-      "drift_status": "skip",
-      "behind": null,
-      "ahead": null,
-      "drift_detail": "branch not found upstream or locally",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_status": "behind",
+      "behind": 449,
+      "ahead": 0,
+      "drift_detail": "behind by 449",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "ECC",
@@ -784,7 +784,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "awesome-llm-apps",
@@ -811,7 +811,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "openGym",
@@ -838,7 +838,7 @@
       "behind": 394,
       "ahead": 0,
       "drift_detail": "behind by 394",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "onetake",
@@ -865,7 +865,7 @@
       "behind": 10,
       "ahead": 0,
       "drift_detail": "behind by 10",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "cleanyourtv",
@@ -889,10 +889,10 @@
       "upstream": "Gathin23/cleanyourtv",
       "upstream_branch": "main",
       "drift_status": "behind",
-      "behind": 795,
+      "behind": 990,
       "ahead": 0,
-      "drift_detail": "behind by 795",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 990",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "webamp",
@@ -919,7 +919,7 @@
       "behind": 4,
       "ahead": 0,
       "drift_detail": "behind by 4",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "openfilm",
@@ -946,7 +946,7 @@
       "behind": 103,
       "ahead": 31,
       "drift_detail": "behind by 103, 31 local commit(s)",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "agency-agents",
@@ -973,7 +973,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Deep-Live-Cam",
@@ -1000,7 +1000,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "lemo-opuscar",
@@ -1027,7 +1027,7 @@
       "behind": 4,
       "ahead": 0,
       "drift_detail": "behind by 4",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "9router",
@@ -1054,7 +1054,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "FinceptTerminal",
@@ -1081,7 +1081,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "garden-skills",
@@ -1108,7 +1108,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Invio",
@@ -1121,21 +1121,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 1996,
+      "size": 2351,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-08-16T23:43:52Z",
       "updated_at": "2026-11-10T15:05:02Z",
-      "pushed_at": "2026-12-01T08:02:44Z",
+      "pushed_at": "2026-12-08T12:27:39Z",
       "upstream": "kittendevv/Invio",
       "upstream_branch": "main",
-      "drift_status": "behind",
-      "behind": 12,
+      "drift_status": "ok",
+      "behind": 0,
       "ahead": 0,
-      "drift_detail": "behind by 12",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "up to date",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "OfficeCLI",
@@ -1148,21 +1148,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 319342,
+      "size": 319343,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-07-30T07:27:59Z",
       "updated_at": "2026-11-10T15:04:39Z",
-      "pushed_at": "2026-12-07T10:36:32Z",
+      "pushed_at": "2026-12-08T12:27:54Z",
       "upstream": "iOfficeAI/OfficeCLI",
       "upstream_branch": "main",
-      "drift_status": "behind",
-      "behind": 1,
+      "drift_status": "ok",
+      "behind": 0,
       "ahead": 0,
-      "drift_detail": "behind by 1",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "up to date",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "awesome-selfhosted",
@@ -1185,11 +1185,11 @@
       "pushed_at": "2026-12-06T18:20:05Z",
       "upstream": "awesome-selfhosted/awesome-selfhosted",
       "upstream_branch": "master",
-      "drift_status": "ok",
-      "behind": 0,
+      "drift_status": "behind",
+      "behind": 1,
       "ahead": 0,
-      "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 1",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "superfile",
@@ -1216,7 +1216,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "video-shotcraft",
@@ -1243,7 +1243,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "OpenBB",
@@ -1270,7 +1270,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "openvid",
@@ -1297,7 +1297,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "invoice-builder",
@@ -1310,21 +1310,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 57979,
+      "size": 57709,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-09-20T15:49:12Z",
       "updated_at": "2026-11-10T15:01:55Z",
-      "pushed_at": "2026-12-07T10:36:20Z",
+      "pushed_at": "2026-12-08T12:27:39Z",
       "upstream": "piratuks/invoice-builder",
       "upstream_branch": "main",
-      "drift_status": "behind",
-      "behind": 1,
+      "drift_status": "ok",
+      "behind": 0,
       "ahead": 0,
-      "drift_detail": "behind by 1",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "up to date",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "mobile-mcp",
@@ -1351,7 +1351,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Agent-Reach",
@@ -1378,7 +1378,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "uniface",
@@ -1405,7 +1405,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "dioxus",
@@ -1428,11 +1428,11 @@
       "pushed_at": "2026-12-08T00:51:35Z",
       "upstream": "DioxusLabs/dioxus",
       "upstream_branch": "main",
-      "drift_status": "ok",
-      "behind": 0,
+      "drift_status": "behind",
+      "behind": 2,
       "ahead": 0,
-      "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 2",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "ai-job-search",
@@ -1459,7 +1459,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Claude-Code-Agent-Monitor",
@@ -1486,7 +1486,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "claude-hud",
@@ -1513,7 +1513,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "diagram-design",
@@ -1526,21 +1526,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 38313,
+      "size": 38539,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-09-05T13:17:30Z",
       "updated_at": "2026-11-10T14:57:47Z",
-      "pushed_at": "2026-12-08T00:51:31Z",
+      "pushed_at": "2026-12-08T12:27:27Z",
       "upstream": "cathrynlavery/diagram-design",
       "upstream_branch": "main",
-      "drift_status": "behind",
-      "behind": 10,
+      "drift_status": "ok",
+      "behind": 0,
       "ahead": 0,
-      "drift_detail": "behind by 10",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "up to date",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Paymenter",
@@ -1567,7 +1567,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "graphify",
@@ -1594,7 +1594,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "free-for-dev",
@@ -1607,21 +1607,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 12266,
+      "size": 12497,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "master",
       "created_at": "2026-07-29T03:31:58Z",
       "updated_at": "2026-11-10T14:56:48Z",
-      "pushed_at": "2026-12-08T00:51:35Z",
+      "pushed_at": "2026-12-08T12:27:30Z",
       "upstream": "ripienaar/free-for-dev",
       "upstream_branch": "master",
       "drift_status": "behind",
       "behind": 4,
       "ahead": 0,
       "drift_detail": "behind by 4",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "awesome-harness-engineering",
@@ -1634,21 +1634,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 629,
+      "size": 1045,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-09-05T13:18:15Z",
       "updated_at": "2026-11-10T14:56:29Z",
-      "pushed_at": "2026-12-07T10:36:07Z",
+      "pushed_at": "2026-12-08T12:27:19Z",
       "upstream": "ai-boost/awesome-harness-engineering",
       "upstream_branch": "main",
-      "drift_status": "behind",
-      "behind": 4,
+      "drift_status": "ok",
+      "behind": 0,
       "ahead": 0,
-      "drift_detail": "behind by 4",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "up to date",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "hallmark",
@@ -1675,7 +1675,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "public-apis",
@@ -1702,7 +1702,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "freellmapi",
@@ -1715,21 +1715,21 @@
       "stars": 1,
       "forks": 0,
       "open_issues": 0,
-      "size": 31161,
+      "size": 31167,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-07-29T14:32:56Z",
       "updated_at": "2026-11-10T14:55:57Z",
-      "pushed_at": "2026-12-08T00:51:36Z",
+      "pushed_at": "2026-12-08T12:27:29Z",
       "upstream": "tashfeenahmed/freellmapi",
       "upstream_branch": "main",
       "drift_status": "behind",
-      "behind": 1,
+      "behind": 2,
       "ahead": 0,
-      "drift_detail": "behind by 1",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 2",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "gods-eye-view",
@@ -1742,21 +1742,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 287681,
+      "size": 290306,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-09-10T02:28:59Z",
       "updated_at": "2026-11-10T14:55:36Z",
-      "pushed_at": "2026-12-08T00:51:37Z",
+      "pushed_at": "2026-12-08T12:27:31Z",
       "upstream": "bilawalsidhu/gods-eye-view",
       "upstream_branch": "main",
-      "drift_status": "behind",
-      "behind": 107,
+      "drift_status": "ok",
+      "behind": 0,
       "ahead": 0,
-      "drift_detail": "behind by 107",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "up to date",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "GeoLibre",
@@ -1769,21 +1769,21 @@
       "stars": 0,
       "forks": 1,
       "open_issues": 0,
-      "size": 91522,
+      "size": 92281,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-08-09T15:07:33Z",
       "updated_at": "2026-11-10T14:55:25Z",
-      "pushed_at": "2026-12-08T00:51:39Z",
+      "pushed_at": "2026-12-08T12:27:30Z",
       "upstream": "opengeos/GeoLibre",
       "upstream_branch": "main",
       "drift_status": "behind",
-      "behind": 3,
+      "behind": 4,
       "ahead": 0,
-      "drift_detail": "behind by 3",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 4",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "openship",
@@ -1810,7 +1810,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "kde-audio-visualizer",
@@ -1837,7 +1837,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "tweakcc",
@@ -1864,7 +1864,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "openscreen-NEW",
@@ -1891,7 +1891,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "prime-agent",
@@ -1904,21 +1904,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 79143,
+      "size": 79133,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-08-07T00:41:44Z",
       "updated_at": "2026-11-10T14:52:04Z",
-      "pushed_at": "2026-12-08T00:53:22Z",
+      "pushed_at": "2026-12-08T12:28:06Z",
       "upstream": "PrimeIntellect-ai/prime-agent",
       "upstream_branch": "main",
       "drift_status": "ok",
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "AstrBot",
@@ -1931,21 +1931,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 73627,
+      "size": 73666,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "master",
       "created_at": "2026-08-08T09:44:31Z",
       "updated_at": "2026-11-10T14:51:39Z",
-      "pushed_at": "2026-12-08T00:51:24Z",
+      "pushed_at": "2026-12-08T12:27:24Z",
       "upstream": "AstrBotDevs/AstrBot",
       "upstream_branch": "master",
-      "drift_status": "behind",
-      "behind": 3,
+      "drift_status": "ok",
+      "behind": 0,
       "ahead": 0,
-      "drift_detail": "behind by 3",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "up to date",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "orca",
@@ -1958,21 +1958,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 1820690,
+      "size": 1840256,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-08-01T14:07:06Z",
       "updated_at": "2026-11-10T14:51:20Z",
-      "pushed_at": "2026-12-08T00:53:16Z",
+      "pushed_at": "2026-12-08T12:28:06Z",
       "upstream": "stablyai/orca",
       "upstream_branch": "main",
       "drift_status": "behind",
-      "behind": 184,
+      "behind": 48,
       "ahead": 0,
-      "drift_detail": "behind by 184",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 48",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "buzz",
@@ -1985,21 +1985,21 @@
       "stars": 1,
       "forks": 0,
       "open_issues": 0,
-      "size": 161123,
+      "size": 160150,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-08-07T20:27:35Z",
       "updated_at": "2026-11-10T14:51:14Z",
-      "pushed_at": "2026-12-08T00:51:32Z",
+      "pushed_at": "2026-12-08T12:27:21Z",
       "upstream": "block/buzz",
       "upstream_branch": "main",
       "drift_status": "behind",
-      "behind": 4,
+      "behind": 7,
       "ahead": 0,
-      "drift_detail": "behind by 4",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 7",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "impeccable",
@@ -2012,21 +2012,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 681561,
+      "size": 682128,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-09-25T04:50:50Z",
       "updated_at": "2026-11-10T14:49:09Z",
-      "pushed_at": "2026-12-08T00:51:43Z",
+      "pushed_at": "2026-12-08T12:27:35Z",
       "upstream": "pbakaus/impeccable",
       "upstream_branch": "main",
       "drift_status": "behind",
-      "behind": 56,
+      "behind": 6,
       "ahead": 0,
-      "drift_detail": "behind by 56",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 6",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "iptv",
@@ -2053,7 +2053,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "free-claude-code",
@@ -2080,7 +2080,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "obsidian-releases",
@@ -2093,21 +2093,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 370200,
+      "size": 369972,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "master",
       "created_at": "2026-08-02T03:12:20Z",
       "updated_at": "2026-11-10T14:48:33Z",
-      "pushed_at": "2026-12-08T00:52:08Z",
+      "pushed_at": "2026-12-08T12:27:54Z",
       "upstream": "obsidianmd/obsidian-releases",
       "upstream_branch": "master",
       "drift_status": "behind",
-      "behind": 6,
+      "behind": 4,
       "ahead": 0,
-      "drift_detail": "behind by 6",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 4",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "mastra",
@@ -2120,21 +2120,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 1716778,
+      "size": 1714751,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-09-07T17:12:06Z",
       "updated_at": "2026-11-10T14:48:16Z",
-      "pushed_at": "2026-12-08T00:51:52Z",
+      "pushed_at": "2026-12-08T12:27:47Z",
       "upstream": "mastra-ai/mastra",
       "upstream_branch": "main",
       "drift_status": "behind",
-      "behind": 9,
+      "behind": 18,
       "ahead": 0,
-      "drift_detail": "behind by 9",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 18",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "MoneyPrinterTurbo",
@@ -2147,21 +2147,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 542969,
+      "size": 543019,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-07-31T04:08:57Z",
       "updated_at": "2026-11-10T14:47:26Z",
-      "pushed_at": "2026-12-08T00:51:55Z",
+      "pushed_at": "2026-12-08T12:27:48Z",
       "upstream": "harry0703/MoneyPrinterTurbo",
       "upstream_branch": "main",
-      "drift_status": "behind",
-      "behind": 3,
-      "ahead": 1,
-      "drift_detail": "behind by 3, 1 local commit(s)",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_status": "ok",
+      "behind": 0,
+      "ahead": 2,
+      "drift_detail": "up to date",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "NeMo-Agent-Toolkit",
@@ -2188,7 +2188,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "open-seo",
@@ -2215,7 +2215,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Open-Generative-AI",
@@ -2228,21 +2228,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 116222,
+      "size": 116207,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-07-30T04:11:18Z",
       "updated_at": "2026-11-10T14:46:43Z",
-      "pushed_at": "2026-12-07T10:36:35Z",
+      "pushed_at": "2026-12-08T12:27:59Z",
       "upstream": "Anil-matcha/Open-Generative-AI",
       "upstream_branch": "main",
-      "drift_status": "behind",
-      "behind": 1,
+      "drift_status": "ok",
+      "behind": 0,
       "ahead": 0,
-      "drift_detail": "behind by 1",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "up to date",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "OpenViking",
@@ -2255,21 +2255,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 252454,
+      "size": 254278,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-09-05T13:19:02Z",
       "updated_at": "2026-11-10T14:46:42Z",
-      "pushed_at": "2026-12-08T00:53:11Z",
+      "pushed_at": "2026-12-08T12:28:02Z",
       "upstream": "volcengine/OpenViking",
       "upstream_branch": "main",
       "drift_status": "behind",
-      "behind": 15,
+      "behind": 2,
       "ahead": 0,
-      "drift_detail": "behind by 15",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 2",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "transformers",
@@ -2282,21 +2282,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 453881,
+      "size": 454595,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-08-10T05:32:47Z",
       "updated_at": "2026-11-10T14:46:25Z",
-      "pushed_at": "2026-12-08T00:53:53Z",
+      "pushed_at": "2026-12-08T12:28:12Z",
       "upstream": "huggingface/transformers",
       "upstream_branch": "main",
       "drift_status": "behind",
-      "behind": 4,
+      "behind": 5,
       "ahead": 0,
-      "drift_detail": "behind by 4",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 5",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "semantica",
@@ -2323,7 +2323,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "VoxCPM",
@@ -2350,7 +2350,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "vphone-cli",
@@ -2363,21 +2363,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 75335,
+      "size": 74540,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-08-27T15:06:37Z",
       "updated_at": "2026-11-10T14:46:09Z",
-      "pushed_at": "2026-12-06T09:33:16Z",
+      "pushed_at": "2026-12-08T12:28:17Z",
       "upstream": "Lakr233/vphone-cli",
       "upstream_branch": "main",
       "drift_status": "ok",
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Switchyard",
@@ -2400,11 +2400,11 @@
       "pushed_at": "2026-12-08T00:53:47Z",
       "upstream": "NVIDIA-NeMo/Switchyard",
       "upstream_branch": "main",
-      "drift_status": "ok",
-      "behind": 0,
+      "drift_status": "behind",
+      "behind": 3,
       "ahead": 0,
-      "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 3",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "whisper.cpp",
@@ -2417,21 +2417,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 54563,
+      "size": 54565,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "master",
       "created_at": "2026-09-05T12:23:44Z",
       "updated_at": "2026-11-10T14:46:00Z",
-      "pushed_at": "2026-12-08T00:54:04Z",
+      "pushed_at": "2026-12-08T12:28:20Z",
       "upstream": "ggml-org/whisper.cpp",
       "upstream_branch": "master",
-      "drift_status": "behind",
-      "behind": 1,
+      "drift_status": "ok",
+      "behind": 0,
       "ahead": 0,
-      "drift_detail": "behind by 1",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "up to date",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "worldmonitor",
@@ -2444,21 +2444,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 391290,
+      "size": 388529,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-08-01T14:16:46Z",
       "updated_at": "2026-11-10T14:46:00Z",
-      "pushed_at": "2026-12-08T00:54:05Z",
+      "pushed_at": "2026-12-08T12:28:19Z",
       "upstream": "koala73/worldmonitor",
       "upstream_branch": "main",
       "drift_status": "behind",
-      "behind": 6,
+      "behind": 9,
       "ahead": 0,
-      "drift_detail": "behind by 6",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 9",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "ui-ux-pro-max-skill",
@@ -2471,21 +2471,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 8910,
+      "size": 8915,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-09-17T15:18:32Z",
       "updated_at": "2026-11-10T14:45:20Z",
-      "pushed_at": "2026-12-08T00:53:54Z",
+      "pushed_at": "2026-12-08T12:28:13Z",
       "upstream": "nextlevelbuilder/ui-ux-pro-max-skill",
       "upstream_branch": "main",
       "drift_status": "behind",
       "behind": 1,
       "ahead": 0,
       "drift_detail": "behind by 1",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "open-design",
@@ -2498,21 +2498,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 703535,
+      "size": 703998,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-07-19T10:23:27Z",
       "updated_at": "2026-11-10T14:44:47Z",
-      "pushed_at": "2026-12-04T06:27:28Z",
+      "pushed_at": "2026-12-08T12:27:58Z",
       "upstream": "nexu-io/open-design",
       "upstream_branch": "main",
       "drift_status": "ok",
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "ComfyUI",
@@ -2532,14 +2532,14 @@
       "default_branch": "master",
       "created_at": "2026-07-27T22:54:08Z",
       "updated_at": "2026-11-10T13:48:17Z",
-      "pushed_at": "2026-12-08T00:51:31Z",
+      "pushed_at": "2026-12-08T12:27:28Z",
       "upstream": "Comfy-Org/ComfyUI",
       "upstream_branch": "master",
       "drift_status": "behind",
       "behind": 1,
       "ahead": 0,
       "drift_detail": "behind by 1",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Personal-Site",
@@ -2593,7 +2593,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "OBLITERATUS",
@@ -2620,7 +2620,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "awesome-free-llm-apis",
@@ -2647,7 +2647,7 @@
       "behind": 0,
       "ahead": 8,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "book-to-skill",
@@ -2660,21 +2660,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 2947,
+      "size": 3013,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "master",
       "created_at": "2026-08-08T18:22:34Z",
       "updated_at": "2026-11-03T22:36:59Z",
-      "pushed_at": "2026-12-04T06:25:59Z",
+      "pushed_at": "2026-12-08T12:27:47Z",
       "upstream": "virgiliojr94/book-to-skill",
       "upstream_branch": "master",
       "drift_status": "behind",
-      "behind": 6,
+      "behind": 1,
       "ahead": 0,
-      "drift_detail": "behind by 6",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "behind by 1",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "SurfSense",
@@ -2701,7 +2701,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "magic-resume",
@@ -2714,21 +2714,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 346710,
+      "size": 346713,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-07-23T14:53:44Z",
       "updated_at": "2026-11-02T19:53:46Z",
-      "pushed_at": "2026-12-08T00:51:51Z",
+      "pushed_at": "2026-12-08T12:27:46Z",
       "upstream": "JOYCEQL/magic-resume",
       "upstream_branch": "main",
       "drift_status": "ok",
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "stemkit",
@@ -2755,7 +2755,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "vibeyard",
@@ -2782,7 +2782,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "skills",
@@ -2795,21 +2795,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 2226,
+      "size": 2253,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-08-01T14:16:11Z",
       "updated_at": "2026-11-01T02:57:42Z",
-      "pushed_at": "2026-12-08T00:53:49Z",
+      "pushed_at": "2026-12-08T12:28:24Z",
       "upstream": "mattpocock/skills",
       "upstream_branch": "main",
-      "drift_status": "behind",
-      "behind": 1,
+      "drift_status": "ok",
+      "behind": 0,
       "ahead": 0,
-      "drift_detail": "behind by 1",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "up to date",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "brag",
@@ -2836,7 +2836,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "openscreen",
@@ -2863,7 +2863,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "OmniChar",
@@ -2890,7 +2890,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "L1B3RT4S",
@@ -2917,7 +2917,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "KARIMO",
@@ -2944,7 +2944,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Instatic",
@@ -2971,7 +2971,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "i-have-adhd",
@@ -2984,21 +2984,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 837,
+      "size": 874,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-08-01T14:06:28Z",
       "updated_at": "2026-11-01T02:45:47Z",
-      "pushed_at": "2026-12-06T09:32:45Z",
+      "pushed_at": "2026-12-08T12:27:35Z",
       "upstream": "ayghri/i-have-adhd",
       "upstream_branch": "main",
-      "drift_status": "behind",
-      "behind": 4,
+      "drift_status": "ok",
+      "behind": 0,
       "ahead": 0,
-      "drift_detail": "behind by 4",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "up to date",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "awesome-design-md",
@@ -3025,7 +3025,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "crm",
@@ -3052,7 +3052,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "9drive",
@@ -3079,7 +3079,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "reanimate",
@@ -3106,7 +3106,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "resume-website",
@@ -3195,7 +3195,7 @@
       "behind": null,
       "ahead": null,
       "drift_detail": "branch mismatch: yours 'release/v3.8.49' vs upstream 'release/v3.8.56'",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Rofi-Beats-Windows",
@@ -3222,7 +3222,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "50-final-year-projects-with-source-code",
@@ -3249,7 +3249,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "rEFIndWindowsInstaller",
@@ -3276,7 +3276,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Spider-Man",
@@ -3357,7 +3357,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "frontend-slides",
@@ -3384,7 +3384,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "geo-seo-claude",
@@ -3411,7 +3411,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "heartlib",
@@ -3424,21 +3424,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 10465,
+      "size": 10472,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-08-31T14:18:54Z",
       "updated_at": "2026-10-09T09:40:01Z",
-      "pushed_at": "2026-12-06T18:20:22Z",
+      "pushed_at": "2026-12-08T12:27:32Z",
       "upstream": "HeartMuLa/heartlib",
       "upstream_branch": "main",
-      "drift_status": "behind",
-      "behind": 1,
+      "drift_status": "ok",
+      "behind": 0,
       "ahead": 0,
-      "drift_detail": "behind by 1",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "up to date",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "replica-skill",
@@ -3465,7 +3465,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "ai-legal-claude",
@@ -3492,7 +3492,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "camofox-browser",
@@ -3519,7 +3519,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "icloud-linux",
@@ -3546,7 +3546,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "scroll-craft",
@@ -3573,7 +3573,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "latentbox",
@@ -3600,7 +3600,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "ai-agent-book",
@@ -3613,21 +3613,21 @@
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "size": 817110,
+      "size": 817138,
       "fork": true,
       "archived": false,
       "has_pages": false,
       "default_branch": "main",
       "created_at": "2026-08-01T14:20:37Z",
       "updated_at": "2026-10-02T03:35:44Z",
-      "pushed_at": "2026-12-07T10:36:02Z",
+      "pushed_at": "2026-12-08T12:27:24Z",
       "upstream": "bojieli/ai-agent-book",
       "upstream_branch": "main",
-      "drift_status": "behind",
-      "behind": 4,
+      "drift_status": "ok",
+      "behind": 0,
       "ahead": 0,
-      "drift_detail": "behind by 4",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_detail": "up to date",
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "claude-video",
@@ -3654,7 +3654,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "liquidglass",
@@ -3681,7 +3681,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "galaxy",
@@ -3708,7 +3708,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "threeui",
@@ -3735,7 +3735,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "shadergradient",
@@ -3762,7 +3762,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "code-review-graph",
@@ -3789,7 +3789,7 @@
       "behind": null,
       "ahead": null,
       "drift_detail": "branch mismatch: yours 'main' vs upstream 'staging'",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "CL4R1T4S",
@@ -3816,7 +3816,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "omniget",
@@ -3843,7 +3843,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "EliteHuman",
@@ -3924,7 +3924,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "3dviz-pro-max",
@@ -3951,7 +3951,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "MoneyPrinterV2",
@@ -3978,7 +3978,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "autosocial",
@@ -4005,7 +4005,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Anthropic-Cybersecurity-Skills",
@@ -4032,7 +4032,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Website-downloader",
@@ -4059,7 +4059,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "awesome-design",
@@ -4086,7 +4086,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "MoneyPrinterTurbo-Extended",
@@ -4113,7 +4113,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Maya",
@@ -4140,7 +4140,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "UI-TARS",
@@ -4167,7 +4167,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "midday",
@@ -4194,7 +4194,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "holaOS",
@@ -4221,7 +4221,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "SpotiFLAC",
@@ -4248,7 +4248,7 @@
       "behind": 0,
       "ahead": 316,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "jarvis-ai-assistant",
@@ -4275,7 +4275,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "videogenpro",
@@ -4302,7 +4302,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "larasend",
@@ -4329,7 +4329,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "holehe",
@@ -4356,7 +4356,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "omniparse",
@@ -4383,7 +4383,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "agent-skills-manager",
@@ -4410,7 +4410,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "musicgpt",
@@ -4437,7 +4437,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "WatchYourLAN",
@@ -4464,7 +4464,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "claude-code-ui",
@@ -4491,7 +4491,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "tvlist-awesome-m3u-m3u8",
@@ -4518,7 +4518,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "agentic-inbox",
@@ -4545,7 +4545,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "G0DM0D3",
@@ -4572,7 +4572,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "phoneintel",
@@ -4599,7 +4599,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Freebuff2API",
@@ -4626,7 +4626,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Crucix",
@@ -4653,7 +4653,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "OpenPlanter",
@@ -4680,7 +4680,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Vehicle-OSINT-Collection",
@@ -4707,7 +4707,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "SkyReels-V2",
@@ -4734,7 +4734,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Moodify-Emotion-Music-App",
@@ -4761,7 +4761,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "ApiVault",
@@ -4788,7 +4788,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "tgbot-verify",
@@ -4815,7 +4815,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "Ada-SI",
@@ -4842,7 +4842,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     },
     {
       "name": "developer-portfolio",
@@ -4869,7 +4869,7 @@
       "behind": 0,
       "ahead": 0,
       "drift_detail": "up to date",
-      "drift_checked_at": "2026-12-08T10:01:10.725497+00:00"
+      "drift_checked_at": "2026-12-08T17:55:20.682180+00:00"
     }
   ]
 }
